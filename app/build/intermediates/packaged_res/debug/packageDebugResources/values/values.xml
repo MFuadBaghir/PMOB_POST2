@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="Artichoke">#FBFCF6</color>
+    <color name="Blue">#131F5F</color>
+    <color name="White">#c4d4e0</color>
+    <string name="app_name">2300018015_PMOB_POST 2</string>
+    <style name="Base.Theme._2300018015_PMOB_POST2" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme._2300018015_PMOB_POST2" parent="Base.Theme._2300018015_PMOB_POST2"/>
+</resources>
